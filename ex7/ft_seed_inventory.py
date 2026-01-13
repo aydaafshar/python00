@@ -1,5 +1,5 @@
 def ft_seed_inventory(seed_type: str, quantity: int, unit: str) -> None:
-    seed=seed_type.capitalize()
+    seed = seed_type.capitalize()
 
     if unit == "packets":
         print(f"{seed} seeds: {quantity} packets available")
@@ -9,5 +9,3 @@ def ft_seed_inventory(seed_type: str, quantity: int, unit: str) -> None:
         print(f"{seed} seeds: covers {quantity} square meter")
     else:
         print("Unknown unit type")
-
-    
